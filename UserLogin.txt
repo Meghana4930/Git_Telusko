@@ -1,0 +1,2 @@
+step1 -user shoud ogin or signup
+step2-then only he can access the dashboard
